@@ -1,0 +1,4 @@
+img[data-sandwich-mode] {
+  object-position: -99999px 0 !important;
+  background: url("chrome-extension://__MSG_@@extension_id__/sandwich.webp") center / cover no-repeat !important;
+}
