@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 const STOPS = [0, 0.0001, 0.0002, 0.0005, 0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
 const LAST = STOPS.length - 1;
-const SANDWICH = `sandwiches/${Math.floor(Math.random() * 66)}.webp`;
+const SANDWICH = `sandwiches/${Math.floor(Math.random() * 67)}.webp`;
 
 function freqToPos(f) {
   const i = STOPS.findLastIndex((s) => s <= f);

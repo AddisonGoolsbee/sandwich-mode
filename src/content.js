@@ -1,5 +1,5 @@
 const ATTR = "data-sandwich-mode";
-const SANDWICHES = 66;
+const SANDWICHES = 67;
 const rolls = new WeakMap();
 let deck = [];
 let previous = null;
