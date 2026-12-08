@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 
-const STOPS = [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
+const STOPS = [0, 0.0001, 0.0002, 0.0005, 0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
 const LAST = STOPS.length - 1;
+const SANDWICH = `sandwiches/${Math.floor(Math.random() * 66)}.webp`;
 
 function freqToPos(f) {
   const i = STOPS.findLastIndex((s) => s <= f);
@@ -47,8 +48,8 @@ export function Popup() {
   const pos = freqToPos(freq);
 
   return (
-    <div className="w-60 px-5 pt-5 pb-3 flex flex-col gap-4">
-      <img src="sandwich.webp" alt="" className="w-40 mx-auto" />
+    <div className="w-60 p-5 flex flex-col gap-4">
+      <img src={SANDWICH} alt="" className="w-40 h-24 object-contain mx-auto" />
       <div className="flex flex-col gap-2.5">
         <div className="flex items-baseline justify-between">
           <label htmlFor="freq" className="text-xs uppercase tracking-wider text-neutral-500">
@@ -87,13 +88,6 @@ export function Popup() {
           }}
         />
       </div>
-      <a
-        className="text-[0.625rem] text-center text-neutral-400 hover:text-neutral-600"
-        target="_blank"
-        href="https://addisongoolsbee.com"
-      >
-        by Addison Goolsbee
-      </a>
     </div>
   );
 }

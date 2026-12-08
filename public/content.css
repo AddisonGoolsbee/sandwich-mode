@@ -1,4 +1,71 @@
 img[data-sandwich-mode] {
   object-position: -99999px 0 !important;
-  background: url("chrome-extension://__MSG_@@extension_id__/sandwich.webp") center / cover no-repeat !important;
+  background: center / contain no-repeat !important;
 }
+
+img[data-sandwich-mode="0"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/0.webp") !important; }
+img[data-sandwich-mode="1"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/1.webp") !important; }
+img[data-sandwich-mode="2"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/2.webp") !important; }
+img[data-sandwich-mode="3"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/3.webp") !important; }
+img[data-sandwich-mode="4"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/4.webp") !important; }
+img[data-sandwich-mode="5"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/5.webp") !important; }
+img[data-sandwich-mode="6"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/6.webp") !important; }
+img[data-sandwich-mode="7"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/7.webp") !important; }
+img[data-sandwich-mode="8"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/8.webp") !important; }
+img[data-sandwich-mode="9"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/9.webp") !important; }
+img[data-sandwich-mode="10"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/10.webp") !important; }
+img[data-sandwich-mode="11"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/11.webp") !important; }
+img[data-sandwich-mode="12"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/12.webp") !important; }
+img[data-sandwich-mode="13"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/13.webp") !important; }
+img[data-sandwich-mode="14"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/14.webp") !important; }
+img[data-sandwich-mode="15"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/15.webp") !important; }
+img[data-sandwich-mode="16"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/16.webp") !important; }
+img[data-sandwich-mode="17"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/17.webp") !important; }
+img[data-sandwich-mode="18"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/18.webp") !important; }
+img[data-sandwich-mode="19"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/19.webp") !important; }
+img[data-sandwich-mode="20"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/20.webp") !important; }
+img[data-sandwich-mode="21"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/21.webp") !important; }
+img[data-sandwich-mode="22"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/22.webp") !important; }
+img[data-sandwich-mode="23"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/23.webp") !important; }
+img[data-sandwich-mode="24"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/24.webp") !important; }
+img[data-sandwich-mode="25"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/25.webp") !important; }
+img[data-sandwich-mode="26"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/26.webp") !important; }
+img[data-sandwich-mode="27"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/27.webp") !important; }
+img[data-sandwich-mode="28"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/28.webp") !important; }
+img[data-sandwich-mode="29"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/29.webp") !important; }
+img[data-sandwich-mode="30"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/30.webp") !important; }
+img[data-sandwich-mode="31"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/31.webp") !important; }
+img[data-sandwich-mode="32"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/32.webp") !important; }
+img[data-sandwich-mode="33"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/33.webp") !important; }
+img[data-sandwich-mode="34"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/34.webp") !important; }
+img[data-sandwich-mode="35"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/35.webp") !important; }
+img[data-sandwich-mode="36"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/36.webp") !important; }
+img[data-sandwich-mode="37"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/37.webp") !important; }
+img[data-sandwich-mode="38"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/38.webp") !important; }
+img[data-sandwich-mode="39"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/39.webp") !important; }
+img[data-sandwich-mode="40"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/40.webp") !important; }
+img[data-sandwich-mode="41"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/41.webp") !important; }
+img[data-sandwich-mode="42"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/42.webp") !important; }
+img[data-sandwich-mode="43"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/43.webp") !important; }
+img[data-sandwich-mode="44"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/44.webp") !important; }
+img[data-sandwich-mode="45"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/45.webp") !important; }
+img[data-sandwich-mode="46"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/46.webp") !important; }
+img[data-sandwich-mode="47"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/47.webp") !important; }
+img[data-sandwich-mode="48"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/48.webp") !important; }
+img[data-sandwich-mode="49"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/49.webp") !important; }
+img[data-sandwich-mode="50"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/50.webp") !important; }
+img[data-sandwich-mode="51"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/51.webp") !important; }
+img[data-sandwich-mode="52"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/52.webp") !important; }
+img[data-sandwich-mode="53"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/53.webp") !important; }
+img[data-sandwich-mode="54"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/54.webp") !important; }
+img[data-sandwich-mode="55"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/55.webp") !important; }
+img[data-sandwich-mode="56"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/56.webp") !important; }
+img[data-sandwich-mode="57"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/57.webp") !important; }
+img[data-sandwich-mode="58"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/58.webp") !important; }
+img[data-sandwich-mode="59"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/59.webp") !important; }
+img[data-sandwich-mode="60"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/60.webp") !important; }
+img[data-sandwich-mode="61"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/61.webp") !important; }
+img[data-sandwich-mode="62"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/62.webp") !important; }
+img[data-sandwich-mode="63"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/63.webp") !important; }
+img[data-sandwich-mode="64"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/64.webp") !important; }
+img[data-sandwich-mode="65"] { background-image: url("chrome-extension://__MSG_@@extension_id__/sandwiches/65.webp") !important; }
