@@ -1,17 +1,27 @@
 const ATTR = "data-sandwich-mode";
 const SANDWICHES = 66;
-const PER_PAGE = 12;
-const palette = Array.from({ length: SANDWICHES }, (_, i) => i)
-  .sort(() => Math.random() - 0.5)
-  .slice(0, PER_PAGE);
 const rolls = new WeakMap();
+let deck = [];
+let previous = null;
 let threshold = 0;
 let pending = false;
+
+function draw() {
+  if (!deck.length) {
+    deck = Array.from({ length: SANDWICHES }, (_, i) => String(i));
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+    if (deck[deck.length - 1] === previous) [deck[0], deck[deck.length - 1]] = [deck[deck.length - 1], deck[0]];
+  }
+  return (previous = deck.pop());
+}
 
 function roll(img) {
   let r = rolls.get(img);
   if (!r) {
-    r = [Math.random(), String(palette[Math.floor(Math.random() * PER_PAGE)])];
+    r = { chance: Math.random(), pick: null };
     rolls.set(img, r);
   }
   return r;
@@ -26,13 +36,13 @@ function applyAll(root) {
   const imgs = root.tagName === "IMG" ? [root] : root.firstElementChild ? root.getElementsByTagName("img") : [];
   const changes = [];
   for (const img of imgs) {
-    const [r, pick] = roll(img);
-    const on = r < threshold;
-    if (on !== img.hasAttribute(ATTR)) changes.push([img, on, pick]);
+    const r = roll(img);
+    const on = r.chance < threshold;
+    if (on !== img.hasAttribute(ATTR)) changes.push([img, on, r]);
   }
   const fades = changes.map(([img]) => onScreen(img));
-  changes.forEach(([img, on, pick], i) => {
-    if (on) img.setAttribute(ATTR, pick);
+  changes.forEach(([img, on, r], i) => {
+    if (on) img.setAttribute(ATTR, (r.pick ??= draw()));
     else img.removeAttribute(ATTR);
     if (fades[i]) img.animate({ filter: ["opacity(0)", "opacity(1)"] }, { duration: 300, easing: "ease-out", composite: "add" });
   });
