@@ -8,7 +8,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "build:safari": "vite build && scripts/build-safari.sh"
+    "build:safari": "vite build && scripts/build-safari.sh",
+    "build:firefox": "vite build && scripts/build-firefox.sh"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",
