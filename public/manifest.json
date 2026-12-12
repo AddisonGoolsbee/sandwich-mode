@@ -37,6 +37,16 @@
                 "content.css"
             ],
             "run_at": "document_start"
+        },
+        {
+            "matches": [
+                "https://*/*"
+            ],
+            "js": [
+                "shadow.js"
+            ],
+            "run_at": "document_start",
+            "world": "MAIN"
         }
     ],
     "web_accessible_resources": [

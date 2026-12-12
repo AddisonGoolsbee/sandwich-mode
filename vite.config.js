@@ -16,6 +16,7 @@ export default defineConfig({
         background: path.resolve(__dirname, 'src/background.js'),
         // content script
         content: path.resolve(__dirname, 'src/content.js'),
+        shadow: path.resolve(__dirname, 'src/shadow.js'),
       },
       output: {
         // emit them as <name>.js in dist root
