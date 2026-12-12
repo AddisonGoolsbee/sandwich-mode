@@ -4,7 +4,7 @@
 
 <p align="center">Random images on the websites you visit turn into spinning 3D sandwiches.</p>
 
-<p align="center"><a href="https://chromewebstore.google.com/detail/idedpcadgbndpbgnacfbagcmdnioibhm"><b>Get it for Chrome</b></a> · Firefox is in review</p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/idedpcadgbndpbgnacfbagcmdnioibhm"><b>Get it for Chrome</b></a> · <a href="https://addons.mozilla.org/firefox/addon/sandwich-mode/"><b>Get it for Firefox</b></a></p>
 
 <p align="center"><img src="assets/readme/browsing.gif" alt="Scrolling a gallery of wolf photos where some of the photos are spinning sandwiches"></p>
 
