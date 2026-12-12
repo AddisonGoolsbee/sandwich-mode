@@ -35,3 +35,7 @@ No accounts, analytics or network requests. Every sandwich ships inside the exte
 - `npm run build` to build. Then go to `chrome://extensions`, turn on Developer Mode, click Load Unpacked and pick the `dist` folder
 - `npm run watch` for live reload. Install [Extensions Reloader](https://chromewebstore.google.com/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) and click it to reload Sandwich Mode
 - `npm run build:firefox` builds the Firefox add-on into `firefox/sandwich-mode.zip` (needs Node 20+ and macOS `sed`)
+
+### License
+
+Code is [MIT](LICENSE). The sandwich animations are from [rotatingsandwiches.com](https://rotatingsandwiches.com) and not covered by it.
